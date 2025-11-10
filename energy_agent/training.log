@@ -1,0 +1,24 @@
+2025-10-23 10:06:26,885 - PPOAgent - INFO - PPO Agent initialized: 12 cells, 120 UEs
+2025-10-23 10:06:26,886 - PPOAgent - INFO - State dim: 175, Action dim: 12
+2025-10-23 10:06:26,887 - PPOAgent - INFO - Device: cpu
+2025-10-23 10:08:25,189 - PPOAgent - INFO - PPO Agent initialized: 12 cells, 120 UEs
+2025-10-23 10:08:25,190 - PPOAgent - INFO - State dim: 175, Action dim: 12
+2025-10-23 10:08:25,190 - PPOAgent - INFO - Device: cpu
+2025-10-23 10:13:23,201 - PPOAgent - INFO - PPO Agent initialized: 12 cells, 120 UEs
+2025-10-23 10:13:23,202 - PPOAgent - INFO - State dim: 175, Action dim: 12
+2025-10-23 10:13:23,202 - PPOAgent - INFO - Device: cpu
+2025-10-23 10:14:56,134 - PPOAgent - INFO - PPO Agent initialized: 12 cells, 120 UEs
+2025-10-23 10:14:56,135 - PPOAgent - INFO - State dim: 175, Action dim: 12
+2025-10-23 10:14:56,136 - PPOAgent - INFO - Device: cpu
+2025-10-23 10:15:45,060 - PPOAgent - INFO - PPO Agent initialized: 12 cells, 120 UEs
+2025-10-23 10:15:45,060 - PPOAgent - INFO - State dim: 175, Action dim: 12
+2025-10-23 10:15:45,060 - PPOAgent - INFO - Device: cpu
+2025-10-23 10:31:57,856 - PPOAgent - INFO - PPO Agent initialized: 12 cells, 120 UEs
+2025-10-23 10:31:57,856 - PPOAgent - INFO - State dim: 175, Action dim: 12
+2025-10-23 10:31:57,856 - PPOAgent - INFO - Device: cpu
+2025-10-23 10:36:22,863 - PPOAgent - INFO - PPO Agent initialized: 12 cells, 120 UEs
+2025-10-23 10:36:22,864 - PPOAgent - INFO - State dim: 175, Action dim: 12
+2025-10-23 10:36:22,864 - PPOAgent - INFO - Device: cpu
+2025-10-23 10:47:21,372 - PPOAgent - INFO - PPO Agent initialized: 12 cells, 120 UEs
+2025-10-23 10:47:21,372 - PPOAgent - INFO - State dim: 175, Action dim: 12
+2025-10-23 10:47:21,373 - PPOAgent - INFO - Device: cpu
